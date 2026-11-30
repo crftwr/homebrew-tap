@@ -3,8 +3,8 @@ class Xefm < Formula
 
   desc "Dual-pane file manager for the terminal"
   homepage "https://github.com/crftwr/xefm"
-  url "https://files.pythonhosted.org/packages/da/85/b2d64f7c025e06c5b3dee586aff1bcadb94688efbd4927a918e4de5ea6ee/xefm-1.17.1.tar.gz"
-  sha256 "95020e2c1edba933d07b76d2c5f42992ae4e91c008d8c57bc88237a7d5021656"
+  url "https://files.pythonhosted.org/packages/d3/9a/7ef5b0bf0758bd0a62354ebb1670f7dd488896353160c2a42c73ededbd00/xefm-1.18.0.tar.gz"
+  sha256 "f02a8e76fa223094c9379fb91ddf30254e452346c621c7c28125f0e08bfd2312"
   license "MIT"
 
   bottle do
@@ -54,13 +54,13 @@ class Xefm < Formula
   ]
 
   resource "boto3" do
-    url "https://files.pythonhosted.org/packages/24/43/993eec3594eab145ec751af0ef1dadbad0beb01b304b99d7ed0b68c31a71/boto3-1.44.9.tar.gz"
-    sha256 "da4199076833547445a7181e38e833f476808142df95084b2b46c8b2a107aa66"
+    url "https://files.pythonhosted.org/packages/fd/64/0753b9d533f66bbedf49d19e53292010c5e6a3bb9a9cf0aadeea3e6b04aa/boto3-1.44.13.tar.gz"
+    sha256 "879de3341ade5abc796bb5835130882f97a041f24f2bc4ee9bc1febd57cb2552"
   end
 
   resource "botocore" do
-    url "https://files.pythonhosted.org/packages/04/10/cf5cb95dee4b956eb785e5225aa47054872bbcf263241e926fa796c388ce/botocore-1.44.9.tar.gz"
-    sha256 "1f783e0b31f0053f41f4239b7a7e2e73957f25cdc6b2f45d113f1b575a4db10b"
+    url "https://files.pythonhosted.org/packages/ca/34/8525d2d4e72bbd7987882f22b5a9579ce914970ce1656f18e77f29cc52ae/botocore-1.44.13.tar.gz"
+    sha256 "9e5684e0cccc012ac2eb6db0bbf89617af3f369251aa89b02193789007c043d3"
   end
 
   resource "doc-files" do
@@ -79,8 +79,8 @@ class Xefm < Formula
   end
 
   resource "puikit" do
-    url "https://files.pythonhosted.org/packages/81/31/c3e399d39941d0e65914e919998de622b07084967df8e0bd532deb3be1ab/puikit-1.31.0.tar.gz"
-    sha256 "95c880b925831b607685ce5dfff0d3e5a767ffb2d23fbfea50b494c8837f9aaa"
+    url "https://files.pythonhosted.org/packages/46/32/709bf2b71c75e56b5e3fbd99425797e03f606c642f93e9f58335cbefdc6f/puikit-1.36.0.tar.gz"
+    sha256 "bc62c4658b9a483571d29a56fa8a32052a206208b8bbc18e2924d26a6701a1f2"
   end
 
   resource "pygments" do
@@ -94,8 +94,8 @@ class Xefm < Formula
   end
 
   resource "pypdf" do
-    url "https://files.pythonhosted.org/packages/96/5f/f41984a8150ec37c6ee50fa6fa1868d065337b65ba510a155848b2ce0b62/pypdf-7.1.1.tar.gz"
-    sha256 "2eff4e2fc5fb22a6d6711e6f1166cdc9ab5765d90cd0d77dfea3f4aa91a27b1d"
+    url "https://files.pythonhosted.org/packages/89/7b/5dff016bef001c3556c5fdd7645ec80251b78bb496b049d2ab9ec497b087/pypdf-7.2.0.tar.gz"
+    sha256 "b2c637b6f0be3def1f762fd8be20118736bafdffc75badab80db003d7a9ed110"
   end
 
   resource "python-dateutil" do
