@@ -52,7 +52,8 @@ jobs:
             echo "No open PR from $BRANCH at $HEAD_SHA (closed, or pushed to since): nothing to publish"
             exit 0
           fi
-          if ! gh pr diff "$pr" --name-only | grep -q '^Formula/'
+          # grep -q on a pipe races under pipefail (shellcheck SC2337)
+          if ! grep -q '^Formula/' <<<"$(gh pr diff "$pr" --name-only)"
           then
             echo "#$pr changes no formula: no bottles to publish"
             exit 0
