@@ -1,6 +1,6 @@
 cask "xefm" do
-  version "1.19.0"
-  sha256 "aadcb0f871f41ee5f1d1786e6e758b43b46ef398e9e2a0558ab1da7829666f5a"
+  version "1.20.0"
+  sha256 "93e0c6f1b8e365d1d1d00b5cbecb2bdec2c89d26431e63175867db313595479a"
 
   url "https://github.com/crftwr/xefm/releases/download/v#{version}/XeFM-#{version}-macos.dmg"
   name "XeFM"
