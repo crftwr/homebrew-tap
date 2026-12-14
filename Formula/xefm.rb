@@ -8,9 +8,9 @@ class Xefm < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/crftwr/homebrew-tap/releases/download/xefm-1.19.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "faf1802e9d35e7f440f039bf108c49f26147a6650918e3d8d3d91c1f6f1ae5e9"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "0334faf93cf2705ef5a9c0173f092a1b7c02229b143a3894f64670fac8fb769f"
+    root_url "https://github.com/crftwr/homebrew-tap/releases/download/xefm-1.21.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "8587fc87dabf54b7c19652571ede343379340dabe40961e7b013fae861482da2"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "353945aac373f343c2235c6a057d69905ac0ede4f81d604c692253609f67efcf"
   end
 
   depends_on "libarchive"
